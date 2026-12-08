@@ -1,0 +1,15 @@
+{
+  "name": "kr-worktime-rules",
+  "version": "0.1.0",
+  "description": "Check shift records against Korean Labor Standards Act working-hours rules (52-hour week, breaks, overtime, night and holiday premiums, rest between shifts).",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": ["korea", "labor-law", "working-hours", "52-hours", "hr", "근로기준법", "근로시간"],
+  "author": "Yojoong Jung",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
